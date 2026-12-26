@@ -1,0 +1,40 @@
+{
+    "name": "CIC Comprehensive Center",
+    "short_name": "CIC",
+    "description": "We specialize in advanced neurovascular and vascular therapies, enhancing patient outcomes with innovative solutions.",
+    "start_url": "/?source=pwa",
+    "scope": "/",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f8f9fa",
+    "theme_color": "#c2185b",
+    "categories": ["health", "medical", "wellness"],
+    "dir": "ltr",
+    "lang": "ku",
+    "icons": [
+        {
+            "src": "/images/icon-192x192.png",
+            "type": "image/png",
+            "sizes": "192x192",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "/images/icon-512x512.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "any maskable"
+        }
+    ],
+    "screenshots": [
+        {
+            "src": "/screenshots/home.png",
+            "type": "image/png",
+            "sizes": "1080x1920"
+        },
+        {
+            "src": "/screenshots/booking.png",
+            "type": "image/png",
+            "sizes": "1080x1920"
+        }
+    ]
+}

@@ -1,0 +1,198 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Body Styling */
+body {
+    background: linear-gradient(to bottom, #001f3f, #0074D9 50%, #ffffff);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 20px;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* App Bar */
+.app-bar {
+    background: linear-gradient(to right, #0074D9, #FF4136);
+    color: white;
+    width: 100%;
+    padding: 20px 30px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-bar h1 {
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.app-bar nav {
+    display: flex;
+    gap: 15px;
+}
+
+.app-bar a {
+    background: #ffffff;
+    color: #FF4136;
+    border: 2px solid #FF4136;
+    padding: 10px 15px;
+    border-radius: 30px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+.app-bar a:hover {
+    background: #ff0e0e;
+    transform: scale(1.05);
+    color: #ffffff;
+}
+
+/* Main Container */
+.container {
+    margin-top: 100px;
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    animation: fadeIn 1s ease-in-out;
+}
+
+.container h2 {
+    font-size: 24px;
+    color: #8f1c1c;
+    text-align: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.container h2::after {
+    content: '';
+    position: absolute;
+    width: 60px;
+    height: 3px;
+    background: #144d8e;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+
+/* Alert Message */
+.alert {
+    padding: 15px;
+    background: #ffccbc;
+    color: #d32f2f;
+    border: 1px solid #d32f2f;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Form Styling */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+form input,
+form textarea {
+    font-size: 14px;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    background: #f9f9f9;
+    transition: all 0.3s ease;
+}
+
+form input:focus,
+form textarea:focus {
+    outline: none;
+    border-color: #003979;
+    box-shadow: 0 0 8px rgba(0, 30, 121, 0.2);
+}
+
+form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+form .btn-primary {
+    padding: 15px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(to right, #790000, #ffffff);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    text-transform: uppercase;
+}
+
+form .btn-primary:hover {
+    background: linear-gradient(to right, #b7b7b7, #153cba);
+    transform: scale(1.05);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .app-bar h1 {
+        font-size: 18px;
+    }
+
+    .app-bar a {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+
+    .container {
+        width: 95%;
+        padding: 20px;
+    }
+
+    form input,
+    form textarea {
+        font-size: 12px;
+    }
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
