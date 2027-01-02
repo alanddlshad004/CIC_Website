@@ -1,0 +1,80 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home.php",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/:page(add_vacancy|edit_vacancy|login|logout|vacancies|view_job)",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/:page(add_vacancy|edit_vacancy|login|logout|vacancies|view_job).php",
+      "destination": "/contact",
+      "permanent": false
+    },
+    {
+      "source": "/Kurdish_Arabic.php",
+      "has": [
+        {
+          "type": "query",
+          "key": "lang",
+          "value": "ar"
+        }
+      ],
+      "destination": "/Kurdish_Arabic-ar",
+      "permanent": true
+    },
+    {
+      "source": "/:page.php",
+      "destination": "/:page",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(css|js)/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/images/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=604800"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    }
+  ]
+}
